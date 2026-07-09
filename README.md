@@ -238,3 +238,9 @@ Contributions are welcome!
     Test your changes.
 
     Open a pull request with a clear description.
+
+
+🙏 Acknowledgments
+
+Built with Python, open‑source libraries, and the love of cybersecurity.
+Special thanks to the developers of Nmap, Scapy, Frida, Boofuzz, Hashcat, Trivy, BloodHound, and all the other tools that make this suite possible.
